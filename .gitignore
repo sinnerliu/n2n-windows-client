@@ -1,0 +1,23 @@
+# 排除 Visual Studio 缓存和个人设置
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 排除编译输出目录
+[Bb]in/
+[Oo]bj/
+
+# 排除缓存和日志文件
+*.log
+*.cache
+WindowsClient.sln.cache
+
+# 排除 NuGet 包目录
+packages/
+
+# 排除其他临时文件
+*.tmp
+
+build-output/
